@@ -1,0 +1,11 @@
+arxiv
+beautifulsoup4
+crewai
+crewai_tools
+google
+gradio
+ipykernel
+llama_index
+python-dotenv
+requests
+transformers
